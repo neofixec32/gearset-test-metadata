@@ -4,7 +4,7 @@
     <pluralLabel>Widgets</pluralLabel>
     <description>Fixture custom object for Gearset staging tests.</description>
     <nameField>
-        <label>Widget Name</label>
+        <label>Widget Name &lt;img src=x&gt;</label>
         <type>Text</type>
     </nameField>
     <deploymentStatus>Deployed</deploymentStatus>
